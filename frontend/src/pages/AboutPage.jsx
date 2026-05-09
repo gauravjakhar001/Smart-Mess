@@ -67,7 +67,7 @@ export const AboutPage = ({ onBack }) => {
               {/* Avatar */}
               <div className="relative shrink-0">
                 <div className="w-16 h-16 rounded-2xl bg-[#eff6ff] border-2 border-[#bfdbfe] flex items-center justify-center text-xl font-black text-[#2563eb]">
-                  AY
+                  GJ
                 </div>
                 <div className="absolute bottom-0.5 right-0.5 w-3 h-3 rounded-full bg-[#f97316] border-2 border-white" />
               </div>
@@ -76,7 +76,7 @@ export const AboutPage = ({ onBack }) => {
               <div className="flex-1 min-w-[200px]">
                 <div className="flex items-center gap-2 flex-wrap mb-1">
                   <h3 className="text-lg font-extrabold text-[#0f172a] tracking-tight">
-                    Aditya Yadav
+                    Gaurav Jakhar
                   </h3>
                   <div className="flex items-center gap-1 px-2 py-0.5 rounded bg-[#eff6ff] border border-[#bfdbfe] text-[9px] font-bold text-[#2563eb] uppercase tracking-wider">
                     <Sparkles size={8} /> Open to Work
@@ -94,7 +94,7 @@ export const AboutPage = ({ onBack }) => {
                 </p>
 
                 <a
-                  href="https://www.linkedin.com/in/adityayadav25/"
+                  href="https://www.linkedin.com/in/gaurav-jakhar-0432a42a0/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#2563eb] text-white text-xs font-bold no-underline hover:bg-[#1d4ed8] transition-colors"

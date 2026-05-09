@@ -61,20 +61,20 @@ export const Footer = ({ show, onNavigate }) => {
             </p>
             <div className="space-y-3">
               <a
-                href="https://www.linkedin.com/in/adityayadav25/"
+                href="https://www.linkedin.com/in/gaurav-jakhar-0432a42a0/"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-2 text-sm text-[#64748b] hover:text-[#2563eb]"
               >
                 <FaLinkedin size={14} />
-                Aditya Yadav
+                Gaurav Jakhar
               </a>
               <a
-                href="mailto:adityaayadav@gmail.com"
+                href="mailto:jakhargaurav001@gmail.com"
                 className="flex items-center gap-2 text-sm text-[#64748b] hover:text-[#2563eb]"
               >
                 <Mail size={14} />
-                adityaayadav@gmail.com
+                jakhargaurav001@gmail.com
               </a>
               <a
                 href="https://github.com"
@@ -96,7 +96,7 @@ export const Footer = ({ show, onNavigate }) => {
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
           <p className="text-xs text-[#94a3b8]">© 2026 Smart Mess System. All rights reserved.</p>
           <p className="text-xs text-[#94a3b8] flex items-center gap-1">
-            Made with <Heart size={11} color="#ef4444" fill="#ef4444" /> by Aditya Yadav
+            Made with <Heart size={11} color="#ef4444" fill="#ef4444" /> by Gaurav Jakhar
           </p>
         </div>
       </div>
